@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "effects": {
+    "natal-neve": {
+      "pattern": "twinkle",
+      "speed": 40,
+      "brightness": 100,
+      "palette": [
+        [
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          180,
+          0
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ]
+    },
+    "festa-junina": {
+      "pattern": "theater",
+      "speed": 80,
+      "brightness": 90,
+      "palette": [
+        [
+          255,
+          40,
+          0
+        ],
+        [
+          255,
+          220,
+          0
+        ],
+        [
+          0,
+          120,
+          255
+        ]
+      ]
+    },
+    "ano-novo": {
+      "pattern": "gradient",
+      "speed": 30,
+      "brightness": 120,
+      "palette": [
+        [
+          255,
+          0,
+          128
+        ],
+        [
+          0,
+          200,
+          255
+        ],
+        [
+          255,
+          255,
+          0
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ]
+    },
+    "meu-efeito": {
+      "pattern": "blink",
+      "speed": 40,
+      "brightness": 255,
+      "palette": [
+        [
+          230,
+          255,
+          0
+        ],
+        [
+          0,
+          180,
+          0
+        ]
+      ]
+    }
+  },
+  "default": {
+    "effect": "meu-efeito",
+    "brightness": 255,
+    "power": true
+  },
+  "events": []
+}
