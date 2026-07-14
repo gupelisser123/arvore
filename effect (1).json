@@ -1,0 +1,23 @@
+{
+  "name": "natal-neve",
+  "pattern": "twinkle",
+  "speed": 40,
+  "brightness": 100,
+  "palette": [
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      180,
+      0
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ]
+}
