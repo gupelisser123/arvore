@@ -1,0 +1,31 @@
+{
+  "name": "arvore-petalas",
+  "pattern": "petals-blink",
+  "speed": 500,
+  "brightness": 180,
+  "segments": 85,
+  "petals": "29,28,28",
+  "colors": "255,40,40;255,200,0;40,220,80",
+  "palette": [
+    [
+      255,
+      40,
+      40
+    ],
+    [
+      255,
+      200,
+      0
+    ],
+    [
+      40,
+      220,
+      80
+    ]
+  ],
+  "petal_sizes": [
+    29,
+    28,
+    28
+  ]
+}
