@@ -1,0 +1,19 @@
+{
+  "name": "meu-efeito",
+  "pattern": "blink",
+  "speed": 40,
+  "brightness": 255,
+  "colors": "230,255,0;0,180,0",
+  "palette": [
+    [
+      230,
+      255,
+      0
+    ],
+    [
+      0,
+      180,
+      0
+    ]
+  ]
+}
